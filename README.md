@@ -26,6 +26,7 @@ A curated list of awesome AI Projects resources, libraries, tools and projects.
 - [Dify](https://github.com/langgenius/dify) — Open-source LLM app development platform.
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — Build and run autonomous AI agents.
 - [OpenAI Cookbook](https://github.com/openai/openai-cookbook) — Examples and guides for using the OpenAI API.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed, self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing.
 
 ## Contributing
 
